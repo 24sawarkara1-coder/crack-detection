@@ -221,3 +221,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# project data
+raw/
+raw_photos/
+backup/
+data/field/images/
+data/seg/
+data/det/
+data/cls/
+*.pt
+*.pth
+venv/
