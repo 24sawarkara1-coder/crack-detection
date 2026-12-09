@@ -1,8 +1,10 @@
 numpy
-opencv-python
 pandas
-scikit-image
-matplotlib
+opencv-python-headless
 albumentations
 torch
-pytest
+torchvision
+matplotlib
+seaborn
+scikit-learn
+tqdm
