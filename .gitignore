@@ -1,0 +1,14 @@
+venv/
+dgx-env/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+datasets/
+data/
+outputs/
+*.pth
+*.pt
+*.onnx
+.env
+.vscode/
