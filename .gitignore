@@ -1,14 +1,63 @@
+# ==============================
+# Python virtual environments
+# ==============================
 venv/
-dgx-env/
 .venv/
+env/
+dgx-env/
+
+# ==============================
+# Python cache files
+# ==============================
 __pycache__/
 *.py[cod]
+*$py.class
 .pytest_cache/
-datasets/
-data/
-outputs/
+.mypy_cache/
+.ruff_cache/
+
+# ==============================
+# Jupyter Notebook
+# ==============================
+.ipynb_checkpoints/
+
+# ==============================
+# IDE and editor files
+# ==============================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ==============================
+# Operating system files
+# ==============================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==============================
+# Environment variables and secrets
+# ==============================
+.env
+.env.*
+!.env.example
+
+# ==============================
+# Logs
+# ==============================
+*.log
+
+# ==============================
+# Model checkpoints and weights
+# ==============================
 *.pth
 *.pt
+*.ckpt
 *.onnx
-.env
-.vscode/
+
+# ==============================
+# Temporary files
+# ==============================
+*.tmp
+*.bak

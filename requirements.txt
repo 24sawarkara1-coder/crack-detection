@@ -5,3 +5,7 @@ matplotlib
 pillow
 scipy
 scikit-image
+pandas
+albumentations
+torch
+pytest
